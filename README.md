@@ -7,4 +7,4 @@ This project demonstrates deploying an AI-based dynamic pricing system on AWS us
 - Trained ML model for price prediction.
 - Deployed on AWS EC2 instance with Python 3.
 
-GitHub Repository: https://github.com/Kavya19112004/AWS-SCENARIO-3
+GitHub Repository: https://github.com/ksasirekha/AWS_Scenario_3.git
