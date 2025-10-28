@@ -4,7 +4,7 @@ This project demonstrates deploying an AI-based dynamic pricing system on AWS us
 
 ## Overview
 - Flask web app for dynamic pricing.
-- Trained ML model for price prediction.
+- Trained ML model for price prediction. 
 - Deployed on AWS EC2 instance with Python 3.
 
 GitHub Repository: https://github.com/ksasirekha/AWS_Scenario_3.git
